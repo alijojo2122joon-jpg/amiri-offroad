@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=900,user-scalable=no,viewport-fit=cover">
 <link rel="stylesheet" href="fonts.css">
 <script>window.__loopO={"e_ci": 3.177959,"e_c1": 1.176848,"e_c2": 0.775374,"e_c3": 0.900907,"e_c4": 0.985215,"r_idle": 6.583424,"r_fast": 7.602336,"r_high": 1.514036,"r_high2": 0.790068,"rain": 15.4,"rainroof": 11.4,"wind": 19.4,"forest": 23.4,"night": 21.4,"stream": 11.4,"gravel": 5.2,"road": 5.4,"skid": 2.04,"horn": 0.563061,"crank": 1.445011,"gulls": 15.4,"frogs": 17.4,"flock": 17.4,"r_gravel": 5.4,"r_gravin": 5.4,"r_roadin": 6.4,"r_windin": 7.4,"r_snow": 5.2,"r_reverse": 1.706054}</script>
-<script>window.GAME_CODE=221</script>
+<script>window.GAME_CODE=222</script>
 <title>Amiri Offroad</title>
 <style>
 /* Layout: landscape full-screen 3D world; steering wheel bottom-left, pedals and car buttons bottom-right, route bar and map up top */
@@ -334,7 +334,7 @@ body.editing #comms{pointer-events:auto;outline:2px dashed var(--amber);outline-
 .big.alt,.gbtn.off{color:var(--gold-hi);background:linear-gradient(180deg,#45464d,#2a2b30 60%,#1f2024);border-color:#0d0d0f;box-shadow:inset 0 0 0 1px rgba(74,168,255,.55),inset 0 2px 0 rgba(255,255,255,.12),0 4px 0 #0b0b0d,0 6px 12px rgba(0,0,0,.4);text-shadow:0 1px 0 #000}
 .big.red{color:#ffe0d8;background:linear-gradient(180deg,#a8382c,#6e1d16);border-color:#2b0805;box-shadow:inset 0 0 0 1px rgba(255,170,150,.35),inset 0 2px 0 rgba(255,255,255,.18),0 4px 0 #2b0805}
 #menu{background:linear-gradient(270deg,rgba(8,8,10,.86) 0%,rgba(8,8,10,.5) 30%,rgba(8,8,10,0) 46%)}
-#menu .inner{overflow-y:auto;gap:6px;flex-flow:row wrap;align-content:center;width:min(380px,48vw)}
+#menu .inner{overflow-y:auto;gap:6px;flex-flow:row wrap;align-content:safe center;width:min(380px,48vw)}
 #menu .inner>*{flex:1 1 100%}
 #menu .inner>.mbtn:not(.primary){flex:1 1 calc(50% - 6px);font-size:12px;line-height:1.25}
 .card input[type=text],.card input:not([type]),.card input[type=search],.card textarea{background:#121315;color:var(--parch);border:1px solid rgba(74,168,255,.45);box-shadow:inset 0 2px 5px rgba(0,0,0,.6)}
@@ -492,10 +492,10 @@ body.editing #comms{pointer-events:auto;outline:2px dashed var(--amber);outline-
     <h1>امیری آفرود</h1>
     <p hidden>یک مسیر ۲۴۰ کیلومتری بی‌جاده از دل طبیعت و هشت سرزمین: درهٔ سبز، دریاچه‌ها، جنگل غول‌ها، درهٔ سرخ، فلات، گردنهٔ برفی، کاج‌زار و در آخر دریا. دو طرف جاده یا کوه است یا پرتگاه.</p>
     <div class="mstats"><span>سکه: <b id="msCoins" class="num">۰</b></span><span class="st" hidden>★ <b id="msStars" class="num">۰</b></span><span hidden>مرحله: <b id="msCamp"></b></span><span hidden>مرحله‌های باز: <b id="msBest" class="num">۰</b></span></div>
-    <button class="mbtn primary" id="playBtn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>بازی</button>
-    <button class="mbtn primary" id="mFree" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>نقشهٔ آزاد (جزیره)</button>
-    <button class="mbtn primary" id="mDayk" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 20l6-11 4 6 3-4 7 9z"/><circle cx="17" cy="6" r="2"/></svg>دایکندی: شیخ میران تا نیلی</button>
-    <button class="mbtn primary" id="mBamir" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 17l5-8 4 5 3-3 8 6"/><path d="M5 20c2-1.2 4-1.2 6 0s4 1.2 6 0"/></svg>بامیان تا بند امیر</button>
+    <button class="mbtn primary" id="mBamir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 17l5-8 4 5 3-3 8 6"/><path d="M5 20c2-1.2 4-1.2 6 0s4 1.2 6 0"/></svg>بامیان تا بند امیر</button>
+    <button class="mbtn primary" id="mFree"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>نقشهٔ آزاد (جزیره)</button>
+    <button class="mbtn primary" id="mDayk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 20l6-11 4 6 3-4 7 9z"/><circle cx="17" cy="6" r="2"/></svg>دایکندی: شیخ میران تا نیلی</button>
+    <button class="mbtn primary" id="playBtn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>فهرست مرحله‌ها</button>
     
     <button class="mbtn" id="mOnline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 19c.6-3.2 2.9-5 5.5-5s4.9 1.8 5.5 5M14 14.6c.9-.4 1.9-.6 3-.6 2.3 0 4.2 1.6 4.6 4.5"/></svg>بازی آنلاین (تا ۶ نفر)</button>
     <button class="mbtn" id="mGarage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 10l9-6 9 6v10H3z"/><path d="M7 20v-6h10v6"/></svg>گاراژ، ارتقا و شخصی‌سازی</button>
@@ -1501,7 +1501,7 @@ function processTiles(budgetMs){
   }
   blkBuild();
 }
-function nearObst(x,z){const out=[roadObst,cabObst,dkObst,evObst,bmObst];const ix=Math.floor(x/TILE),iz=Math.floor(z/TILE);for(let j=-1;j<=1;j++)for(let i=-1;i<=1;i++){const T=tiles.get((ix+i)+','+(iz+j));if(T&&T.obst)out.push(T.obst);}return out;}
+function nearObst(x,z){const out=[roadObst,cabObst,dkObst,evObst];if(FREE&&FMAP==='bamir')out.push(bmObst);const ix=Math.floor(x/TILE),iz=Math.floor(z/TILE);for(let j=-1;j<=1;j++)for(let i=-1;i<=1;i++){const T=tiles.get((ix+i)+','+(iz+j));if(T&&T.obst)out.push(T.obst);}return out;}
 
 /* Grass and flowers only right around the car */
 const GP=64,grass=new Map();let grassT=0;
@@ -2947,7 +2947,7 @@ if(saved.v===8&&typeof saved.z==='number'&&saved.z>0&&saved.z<ROADLEN){S.z=saved
 S.x=roadX(S.z);S.th=Math.atan(roadDX(S.z));
 let ST=stats(S.veh);
 // saved in the browser storage and, in the app, also as a file in the phone's storage
-function save(){const js=JSON.stringify({stars:STARS,v:8,lay:3,vset:3,vcar:1,t:Date.now(),veh:S.veh,owned,up:upLv,cust:custAll,coins:S.coins,odo:S.odo,best:S.best,found:S.found,camp:S.camp,z:S.z,x:S.x,th:S.th,stageMax:S.stageMax||0,stageCur:S.stageCur||0,fw:FREE?1:0,dayk:DKSM.dayk,bamir:DKSM.bamir,free:FS?(FREE&&FMAP!=='dayk'&&S.mode==='play'?Object.assign(FS,{x:r2(S.x),z:r2(S.z),th:r2(S.th)}):FS):undefined});
+function save(){const js=JSON.stringify({stars:STARS,v:8,lay:3,vset:3,vcar:1,t:Date.now(),veh:S.veh,owned,up:upLv,cust:custAll,coins:S.coins,odo:S.odo,best:S.best,found:S.found,camp:S.camp,z:S.z,x:S.x,th:S.th,stageMax:S.stageMax||0,stageCur:S.stageCur||0,fw:FREE?1:0,dayk:DKSM.dayk,bamir:DKSM.bamir,free:FS?(FREE&&FMAP==='island'&&S.mode==='play'?Object.assign(FS,{x:r2(S.x),z:r2(S.z),th:r2(S.th)}):FS):undefined});
   try{localStorage.setItem(SAVE,js);}catch(e){}try{if(window.AndroidApp&&AndroidApp.saveData)AndroidApp.saveData(js);}catch(e){}}
 function cleanPlate(v){return typeof v==='string'?v.replace(/[\u0000-\u001f<>]/g,'').trim().slice(0,10):'';}
 const plateMats={};
@@ -3562,13 +3562,14 @@ function applySettings(){if(SET.quality!=='auto'&&Q_LV[SET.quality]!==undefined&
 function refreshMenu(){$('msCamp').textContent=STAGES[S.stageCur||0].name;$('msCoins').textContent=fa(S.coins);$('msStars').textContent=fa(starTot());$('msBest').textContent=fa((S.stageMax||0)+1)+tr_(' از ۵۰');}
 function enterPlay(free,map){
   $('menu').hidden=true;$('hud').hidden=false;$('ctl').hidden=false;document.body.classList.add('playing');
-  S.mode='play';if(!(NET.on&&NET.code!==NET.me&&NET.peers.size)){const fw=true;setWorld(true,map&&RMAP(map)&&DKM[map]&&DKM[map].H?map:'island');if(fw)freeStart();else restartStage(S.stageCur||0,true);}S.camYaw=S.th;camPos.set(S.x-Math.sin(S.th)*9.5,S.y+4.2,S.z-Math.cos(S.th)*9.5);
+  S.mode='play';if(!(NET.on&&NET.code!==NET.me&&NET.peers.size)){const fw=free===true||(free!==false&&FREE);setWorld(fw,map||(free===true?'island':FMAP));if(fw)freeStart();else restartStage(S.stageCur||0,true);}S.camYaw=S.th;camPos.set(S.x-Math.sin(S.th)*9.5,S.y+4.2,S.z-Math.cos(S.th)*9.5);
+  $('pStages').hidden=FREE;
   if(!AU.ac)initAudio();else audioWake();
   // get in: the door shuts, then the key turns
   S.engineOn=false;S.crank=0;S.crankOk=true;S.zone=-1;SFX.door();setTimeout(()=>{if(S.mode==='play'&&!S.engineOn&&S.crank<=0){S.crank=0.8;S.crankOk=true;}},650);
   try{const de=document.documentElement;if(de.requestFullscreen)de.requestFullscreen().then(()=>{if(screen.orientation&&screen.orientation.lock)screen.orientation.lock('landscape').catch(()=>{});}).catch(()=>{});}catch(e){}
 }
-function toMenu(){if(NET.on)netLeave(true);closeModal();S.mode='menu';$('menu').hidden=false;$('hud').hidden=true;$('ctl').hidden=true;document.body.classList.remove('playing');hornOn(false);refreshMenu();save();}
+function toMenu(){if(S.mode==='play'&&FREE)Object.assign(FSC(),{x:r2(S.x),z:r2(S.z),th:r2(S.th)});if(NET.on)netLeave(true);closeModal();S.mode='menu';$('menu').hidden=false;$('hud').hidden=true;$('ctl').hidden=true;document.body.classList.remove('playing');hornOn(false);refreshMenu();save();}
 function exitGame(){if(NET.on)netLeave(true);save();closeModal();S.mode='menu';document.body.classList.remove('playing');$('hud').hidden=true;$('ctl').hidden=true;$('menu').hidden=true;$('bye').hidden=false;
   try{if(document.fullscreenElement)document.exitFullscreen();}catch(e){}try{if(AU.ac)AU.ac.suspend();}catch(e){}
   try{if(window.AndroidApp&&AndroidApp.exit){AndroidApp.exit();return;}}catch(e){}try{window.close();}catch(e){}}
@@ -3577,7 +3578,23 @@ window.__appBack=()=>{if(S.modal==='pause')closeModal();else if(S.modal){const b
 window.__appPause=()=>{save();if(S.mode==='play'&&!S.modal&&!ADS.showing&&!DIR.asking&&!DIR.on&&!REC.native)openModal('pause');audioSleep();try{MUS.wasPlaying=!MUS.el.paused;MUS.el.pause();}catch(e){}};
 window.__appResume=()=>{setTimeout(audioWake,200);try{if(MUS.wasPlaying)MUS.el.play().catch(()=>{});}catch(e){}};
 $('byeBack').addEventListener('click',()=>{$('bye').hidden=true;$('menu').hidden=false;audioWake();refreshMenu();});
-$('playBtn').addEventListener('click',()=>{if(!AU.ac)initAudio();const b=$('playBtn');if(b.dataset.busy)return;if(DKM.bamir&&DKM.bamir.H){enterPlay(true,'bamir');return;}b.dataset.busy='1';toast(tr_('در حال ساختن راه بند امیر…'));dkLoad('bamir').then(()=>{delete b.dataset.busy;enterPlay(true,'bamir');}).catch(e=>{delete b.dataset.busy;toast(tr_('بارگذاری نقشه نشد'));console.error(e);enterPlay(true,'island');});});$('mFree').addEventListener('click',()=>enterPlay(true,'island'));$('mDayk').addEventListener('click',()=>{const b=$('mDayk');if(b.dataset.busy)return;b.dataset.busy='1';toast(tr_('در حال ساختن دایکندی واقعی…'));dkLoad().then(()=>{delete b.dataset.busy;enterPlay(true,'dayk');}).catch(e=>{delete b.dataset.busy;toast(tr_('بارگذاری نقشه نشد'));console.error(e);});});$('mBamir').addEventListener('click',()=>{const b=$('mBamir');if(b.dataset.busy)return;b.dataset.busy='1';toast(tr_('در حال ساختن راه بامیان تا بند امیر…'));dkLoad('bamir').then(()=>{delete b.dataset.busy;enterPlay(true,'bamir');}).catch(e=>{delete b.dataset.busy;toast(tr_('بارگذاری نقشه نشد'));console.error(e);});});$('mGarage').addEventListener('click',()=>{if(!AU.ac)initAudio();openGarage();});$('mSet').addEventListener('click',openSettings);$('mHelp').addEventListener('click',()=>openModal('help'));$('mQuit').addEventListener('click',exitGame);
+async function startRoadMap(map, message){
+  const menu=$('menu');
+  if(menu.inert)return;
+  if(!AU.ac)initAudio();
+  menu.inert=true;
+  try{
+    if(!DKM[map]||!DKM[map].H)toast(tr_(message));
+    await dkLoad(map);
+    enterPlay(true,map);
+  }catch(e){toast(tr_('بارگذاری نقشه نشد'));console.error(e);}
+  finally{menu.inert=false;}
+}
+$('playBtn').addEventListener('click',()=>{if(!AU.ac)initAudio();openStages();});
+$('mFree').addEventListener('click',()=>enterPlay(true,'island'));
+$('mDayk').addEventListener('click',()=>startRoadMap('dayk','در حال ساختن دایکندی واقعی…'));
+$('mBamir').addEventListener('click',()=>startRoadMap('bamir','در حال ساختن راه بامیان تا بند امیر…'));
+$('mGarage').addEventListener('click',()=>{if(!AU.ac)initAudio();openGarage();});$('mSet').addEventListener('click',openSettings);$('mHelp').addEventListener('click',()=>openModal('help'));$('mQuit').addEventListener('click',exitGame);
 $('helpClose').addEventListener('click',closeModal);$('pauseBtn').addEventListener('click',()=>openModal('pause'));$('pResume').addEventListener('click',closeModal);$('pLay').addEventListener('click',()=>{closeModal();startLayout();layFrom='pause';});$('pGarage').addEventListener('click',openGarage);$('pSet').addEventListener('click',openSettings);$('pMenu').addEventListener('click',toMenu);$('pQuit').addEventListener('click',exitGame);
 $('pRestart').addEventListener('click',()=>{const b=$('pRestart');if(!b.dataset.sure){b.dataset.sure='1';b.textContent=tr_('مطمئنی؟ دوباره بزن');setTimeout(()=>{delete b.dataset.sure;b.textContent=FREE?tr_('برگشت به اردوگاه'):tr_('شروع دوبارهٔ همین مرحله');},3000);return;}
   delete b.dataset.sure;b.textContent=FREE?tr_('برگشت به اردوگاه'):tr_('شروع دوبارهٔ همین مرحله');closeModal();S.vx=S.vz=S.vy=S.w=0;S.roll=S.pitch=0;S.engineOn=false;S.rpm=0;if(FREE)freeGo(0);else restartStage(STG.cur);});
@@ -4206,9 +4223,17 @@ function netRx(topic,m){
 function sendAccept(id){tx({t:'acc',to:id,fw:FREE?(FMAP==='dayk'?2:FMAP==='bamir'?3:1):0,name:myName(),veh:S.veh,cu:myCu(S.veh),x:r2(S.x),z:r2(S.z),th:r2(S.th),tod:S.tod,wt:WX.type,wa:WX.amt,wg:WX.target});}
 function netAccept(){$('reqCard').hidden=true;NET.pending=null;}
 function netReject(){$('reqCard').hidden=true;NET.pending=null;}
-function guestStart(m){
-  clearInterval(NET.reqI);NET.joined=true;const P=addPeer(m.f,cleanName(m.name),m.veh,m.cu);
-  setWorld(!!m.fw,m.fw===2?'dayk':m.fw===3&&DKM.bamir&&DKM.bamir.H?'bamir':'island');const hx=num(m.x,S.x),hz=num(m.z,S.z),th=num(m.th,0),side=(NET.me.charCodeAt(2)%3-1)*4;
+async function guestStart(m){
+  const map=m.fw===2?'dayk':m.fw===3?'bamir':'island';
+  const room=NET.code, request=NET.reqUntil;
+  clearInterval(NET.reqI);
+  if(RMAP(map)){
+    try{await dkLoad(map);}
+    catch(e){if(NET.on&&NET.code===room&&NET.reqUntil===request){backToLobby();netError(tr_('بارگذاری نقشه نشد'));}return;}
+  }
+  if(!NET.on||NET.joined||NET.code!==room||NET.reqUntil!==request)return;
+  NET.joined=true;const P=addPeer(m.f,cleanName(m.name),m.veh,m.cu);
+  setWorld(!!m.fw,map);const hx=num(m.x,S.x),hz=num(m.z,S.z),th=num(m.th,0),side=(NET.me.charCodeAt(2)%3-1)*4;
   placeAt(hx-Math.sin(th)*11+Math.cos(th)*side,hz-Math.cos(th)*11-Math.sin(th)*side,th);
   S.tod=num(m.tod,S.tod);
   closeModal();if(S.mode!=='play')enterPlay();
@@ -4860,11 +4885,12 @@ function mapSpeedK(){return !FREE?1:FMAP==='dayk'?0.8:1;}
 // round the villages: small round almond and apricot trees on the slopes, poplars by the houses
 const DKTREE=[['dkpop',0.62,0.85,1.25],['dkorch',0.38,0.8,1.2]];
 function dkConsts(){if(RMAP(FMAP)){DK=DKM[FMAP]||DK;DKS=DKSM[FMAP];FX=DK.cx;FZ=DK.cz;FR=DK.fr;FG=60;FSNOWH=DK.sn||1450;}else{FX=ISL.FX;FZ=ISL.FZ;FR=ISL.FR;FG=ISL.FG;FSNOWH=ISL.FSNOWH;}}
-// a real map's data: Daykundi is inside the page, the others are files next to it (loaded only when that map is chosen)
-function dkLoad(map){map=map||'dayk';const T=DKM[map]||(DKM[map]={vz:0});if(T.H)return Promise.resolve();
-  const src=map==='dayk'?Promise.resolve().then(()=>JSON.parse(document.getElementById('daykJSON').textContent)):(window.__maps&&window.__maps[map]?Promise.resolve(window.__maps[map]):fetch('maps/'+map+'.json').then(r=>{if(!r.ok)throw new Error('map '+map);return r.json();}));
+// Load the selected road map on demand.
+function dkLoad(map){map=map||'dayk';const T=DKM[map]||(DKM[map]={vz:0});if(T.loading)return T.loading;
+  if(T.H)return Promise.resolve();
+  const src=window.__maps&&window.__maps[map]?Promise.resolve(window.__maps[map]):fetch('maps/'+map+'.json').then(r=>{if(!r.ok)throw new Error('map '+map);return r.json();});
   const pix=(url,w,h)=>new Promise((ok,bad)=>{const img=new Image();img.onload=()=>{try{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(img,0,0);ok(x.getImageData(0,0,w,h).data);}catch(e){bad(e);}};img.onerror=bad;img.src=url;});
-  return src.then(D=>{Object.assign(T,D);return Promise.all([pix(T.dem,T.nx,T.nz),T.lg?pix(T.lg.img,T.lg.nx,T.lg.nz):null,T.drape?pix(T.drape.img,T.drape.nx,T.drape.nz):null,T.fdrape?pix(T.fdrape.img,T.fdrape.nx,T.fdrape.nz):null,T.fdem?pix(T.fdem.img,T.fdem.nx,T.fdem.nz):null,T.wide?pix(T.wide.img,T.wide.nx,T.wide.nz):null]);}).then(([px,lp,dp,fp,hp,wp])=>{
+  return T.loading=src.then(D=>{Object.assign(T,D);return Promise.all([pix(T.dem,T.nx,T.nz),T.lg?pix(T.lg.img,T.lg.nx,T.lg.nz):null,T.drape?pix(T.drape.img,T.drape.nx,T.drape.nz):null,T.fdrape?pix(T.fdrape.img,T.fdrape.nx,T.fdrape.nz):null,T.fdem?pix(T.fdem.img,T.fdem.nx,T.fdem.nz):null,T.wide?pix(T.wide.img,T.wide.nx,T.wide.nz):null]);}).then(([px,lp,dp,fp,hp,wp])=>{
     if(wp){const m=T.wide.nx*T.wide.nz,H=new Float32Array(m);for(let i=0;i<m;i++)H[i]=wp[i*4]*256+wp[i*4+1]+1000-T.eb;T.wide.H=H;T.wide.img=null;}
     if(hp){const m=T.fdem.nx*T.fdem.nz,H=new Float32Array(m);for(let i=0;i<m;i++)H[i]=(hp[i*4]*256+hp[i*4+1])/10+1000-T.eb;T.fdem.H=H;T.fdem.img=null;}
     for(const [Q,a] of [[T.drape,dp],[T.fdrape,fp]])if(Q&&a){const m=Q.nx*Q.nz,rgb=new Uint8Array(m*3);for(let i=0;i<m;i++){rgb[i*3]=a[i*4];rgb[i*3+1]=a[i*4+1];rgb[i*3+2]=a[i*4+2];}Q.px=rgb;Q.img=null;}
@@ -4880,7 +4906,7 @@ function dkLoad(map){map=map||'dayk';const T=DKM[map]||(DKM[map]={vz:0});if(T.H)
       for(let k=0;k<m;k++){T.PX.push(X[k]/10);T.PZ.push(Z[k]/10);T.PH.push(Hh[k]/10);T.pv.push(pav[k]);if(k<m-1){T.PX.push((X[k]+X[k+1])/20);T.PZ.push((Z[k]+Z[k+1])/20);T.PH.push((Hh[k]+Hh[k+1])/20);T.pv.push(pav[k]&pav[k+1]);}}
       T.trs.push([i0,T.PX.length-1]);}
     // which of the road's lands the real map borrows its plants, grass and animals from: the windy plateau
-    const f=FREE;FREE=false;const zs=[];for(let z=0;z<ROADLEN;z+=400)if(zoneOf(z)===4)zs.push(z);FREE=f;T.vz=zs.length?zs[zs.length>>1]:120000;});}
+    const f=FREE;FREE=false;const zs=[];for(let z=0;z<ROADLEN;z+=400)if(zoneOf(z)===4)zs.push(z);FREE=f;T.vz=zs.length?zs[zs.length>>1]:120000;}).catch(e=>{T.H=null;throw e;}).finally(()=>{delete T.loading;});}
 const _sat=[0,0,0],_trv=new THREE.Color(),_satC=new THREE.Color(),_hsl={h:0,s:0,l:0};
 function dkSat(x,z){for(const Q of [DK.fdrape,DK.drape]){if(!Q||!Q.px)continue;const fx=(x-Q.x0)/Q.c,fz=(z-Q.z0)/Q.c;if(fx<0||fz<0||fx>=Q.nx-1||fz>=Q.nz-1)continue;
     const i=Math.floor(fx),j=Math.floor(fz),u=fx-i,v=fz-j,k=(j*Q.nx+i)*3,k2=k+Q.nx*3,P=Q.px;
@@ -5764,7 +5790,7 @@ $('evClose').addEventListener('click',()=>{const E=EVT.cur;if(E)E.declined=true;
 window.__EVT={EVT,evSpawn,evAct,evtStep,evReset,evtHonk,evWhere,evAhead};
 
 // switching between the stage road and the free map
-function setWorld(fw,map){brkReset();if(fw&&RMAP(map||FMAP)){DK=DKM[map||FMAP]||DK;DKS=DKSM[map||FMAP];}if(typeof evReset==='function'&&(EVT.cur||EVT.mis))evReset();fw=!!fw;if(fw&&map&&map!==FMAP){if(FW&&FW.group)FW.group.visible=false;if(FW)FWS[FMAP]=FW;FMAP=map;dkConsts();FW=FWS[map]||null;FSNOWQ=null;if(FREE){FREE=false;dkClearHouses();}}
+function setWorld(fw,map){brkReset();if(fw&&RMAP(map||FMAP)){DK=DKM[map||FMAP]||DK;DKS=DKSM[map||FMAP];}if(typeof evReset==='function'&&(EVT.cur||EVT.mis))evReset();fw=!!fw;if(fw&&map&&map!==FMAP){if(FW&&FW.group)FW.group.visible=false;if(FREE)dkClearHouses();if(FW)FWS[FMAP]=FW;FMAP=map;dkConsts();FW=FWS[map]||null;FSNOWQ=null;FREE=false;}
   if(fw)freeInit();noSnowP.value=fw&&RMAP(FMAP)?1:0;if(fw===FREE)return;if(!fw)dkClearHouses();FREE=fw;FW.group&&(FW.group.visible=FREE);
   mhCache.clear();treeCache.clear();for(const [,T] of tiles)disposeTile(T);tiles.clear();blkBuild();tileQueue=[];pTile=[1e9,1e9];
   for(const [,rc] of roadChunks)rc.meshes.forEach(m=>{scene.remove(m);if(m.geometry&&!m.userData.shared)m.geometry.dispose();});roadChunks.clear();roadCiLast=1e9;
@@ -6774,7 +6800,6 @@ function frame(){waterNrm.offset.x=(performance.now()/1000*0.012)%1;waterNrm.off
 }
 rebuildEnv();scanTiles(true);processTiles(1e9);updateRoad(true);applyVehicle();applySettings();refreshMenu();updateGrass(0,true);
 setInterval(()=>{if(S.mode==='play')save();},10000);
-try{dkLoad('bamir').then(()=>{if(S.mode!=='play'){setWorld(true,'bamir');dkStart();S.mode='menu';}}).catch(e=>{console.error(e);setWorld(true,'island');if(FS.x!==null)placeAt(FS.x,FS.z,FS.th);else freeGo(0);});}catch(e){console.error(e);}
 try{const dk=document.createElement('div');dk.className='gearDock';dk.appendChild(document.querySelector('.rightCtl .dash'));$('ctl').appendChild(dk);}catch(e){}try{layDefault();applyLayout();applyMv();}catch(e){}
 try{window.__loadS=(performance.now()/1000).toFixed(1);}catch(e){}
 $('loading').hidden=true;

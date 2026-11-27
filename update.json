@@ -1,13 +1,13 @@
 {
- "code": 221,
+ "code": 222,
  "minApk": 174,
  "apkUrl": "https://raw.githubusercontent.com/alijojo2122joon-jpg/amiri-offroad/main/AmiriOffroad.apk?v=174",
  "files": [
   {
    "path": "index.html",
-   "url": "https://raw.githubusercontent.com/alijojo2122joon-jpg/amiri-offroad/main/index.html?v=221",
-   "sha256": "e021a5d9e5a61e5700cc7bef38b2d9665f3db0e293d956b4c6bd23a9e01341cc",
-   "size": 4951161
+   "url": "https://raw.githubusercontent.com/alijojo2122joon-jpg/amiri-offroad/main/index.html?v=222",
+   "sha256": "1998b6a905b8d2989a36458c1cc71eb8cec379e0a0ac43ba5d8223845c410712",
+   "size": 4950837
   },
   {
    "path": "models/mech.glb",
@@ -716,6 +716,12 @@
    "url": "https://raw.githubusercontent.com/alijojo2122joon-jpg/amiri-offroad/main/maps/bamir.json?v=212",
    "sha256": "1a639300b76af7b8abbf409c277c8eb212350f33ae52b72b2b254d8f19bed0a9",
    "size": 4215984
+  },
+  {
+   "path": "maps/dayk.json",
+   "url": "https://raw.githubusercontent.com/alijojo2122joon-jpg/amiri-offroad/main/maps/dayk.json?v=222",
+   "sha256": "10030f59195b10aad5aed98e9b9b51ef6438695195cff79db1fae3713c6fcf24",
+   "size": 2260346
   }
  ],
  "apkSize": 31793301
